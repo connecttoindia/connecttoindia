@@ -1,0 +1,24 @@
+old_url,status,new_url,reason
+https://navdurgacarefoundation.com/drug-addiction-treatment,301,https://navdurgacarefoundation.com/drug-addiction,Existing redirect kept
+https://navdurgacarefoundation.com/brown-sugar-addiction-treatment,301,https://navdurgacarefoundation.com/brown-sugar-treatment,Existing redirect kept
+https://navdurgacarefoundation.com/whitener-de-addiction-treatment,301,https://navdurgacarefoundation.com/whitener-addiction-treatment,Existing redirect kept
+https://navdurgacarefoundation.com/nasha-mukti-kendra-punjab-9996553638,301,https://navdurgacarefoundation.com/nasha-mukti-kendra-punjab,Duplicate of the Punjab page with a phone number in the URL
+https://navdurgacarefoundation.com/nasha-mukti-kendra-in-punjab-9996553638,301,https://navdurgacarefoundation.com/nasha-mukti-kendra-punjab,Legacy /in- URL (was linked from old pages) to the Punjab page
+https://navdurgacarefoundation.com/nasha-mukti-kendra-jammu-and-kashmir-ladakh,301,https://navdurgacarefoundation.com/nasha-mukti-kendra-jammu-kashmir,Near-duplicate of the J&K page; Ladakh has its own page
+https://navdurgacarefoundation.com/nasha-mukti-kendra-machhiwara-sahib,301,https://navdurgacarefoundation.com/nasha-mukti-kendra-machhiwara,Old internal links pointed to a URL that never existed
+https://navdurgacarefoundation.com/nasha-mukti-kendra-yamunanagar,301,https://navdurgacarefoundation.com/nasha-mukti-kendra-yamuna-nagar,Old internal links pointed to a URL that never existed
+https://navdurgacarefoundation.com/100-recovery-nasha-mukti-kendra-in-punjab,301,https://navdurgacarefoundation.com/blog-nasha-mukti-kendra-in-punjab,"URL/title promised ""100% recovery""; merged into the Punjab guide"
+https://navdurgacarefoundation.com/top-nasha-mukti-kendra-in-punjab-for-alcohol-drug-rehabilitation,301,https://navdurgacarefoundation.com/blog-nasha-mukti-kendra-in-punjab,Near-duplicate Punjab article merged into one guide
+https://navdurgacarefoundation.com/trusted-nasha-mukti-kendra-in-jammu-kashmir-for-addiction-recovery,301,https://navdurgacarefoundation.com/nasha-mukti-kendra-jammu-kashmir,Copy of the Punjab article with wrong H1; merged into the J&K page
+https://navdurgacarefoundation.com/best-nasha-mukti-kendra-in-haryana-for-drug-alcohol-addiction-recovery,301,https://navdurgacarefoundation.com/nasha-mukti-kendra-haryana,Overlapping article merged into the Haryana page
+https://navdurgacarefoundation.com/top-10-rehabilitation-centre-in-india-for-nasha-mukti-kendra,301,https://navdurgacarefoundation.com/best-nasha-mukti-kendra-in-india,"Unverifiable ""Top 10"" ranking removed; replaced by a criteria guide"
+https://navdurgacarefoundation.com/index.php,301,https://navdurgacarefoundation.com/,Duplicate of the home page
+https://navdurgacarefoundation.com/index,301,https://navdurgacarefoundation.com/,Duplicate of the home page
+https://navdurgacarefoundation.com/index.html,301,https://navdurgacarefoundation.com/,Duplicate of the home page
+https://navdurgacarefoundation.com/<any-page>.php,301,https://navdurgacarefoundation.com/<any-page>,Strip .php so only clean URLs exist (was a 302 before)
+https://navdurgacarefoundation.com/nasha-mukti-kendra-in-<name>,301,https://navdurgacarefoundation.com/nasha-mukti-kendra-<name>,"Existing pattern rule kept, now a direct 301"
+http://... and www.,301,https://navdurgacarefoundation.com/...,One-hop https + non-www (was a 302 before)
+https://navdurgacarefoundation.com/header,410,,Template fragments were publicly reachable as half-pages; now Gone
+https://navdurgacarefoundation.com/footer,410,,Template fragments were publicly reachable as half-pages; now Gone
+https://navdurgacarefoundation.com/product-list,410,,Template fragments were publicly reachable as half-pages; now Gone
+https://navdurgacarefoundation.com/demo/,410,,Old demo copy of the site removed from the package

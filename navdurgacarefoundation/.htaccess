@@ -1,0 +1,97 @@
+# Nav Durga Care Foundation - Apache rules (rewritten during the redesign).
+# Every redirect below is a single-hop 301 to the final https://navdurgacarefoundation.com URL.
+Options -Indexes -MultiViews
+DirectoryIndex index.php index.html
+# Real 404 (a local path, NOT a full URL: a full URL turns every 404 into a 302 redirect to the home page).
+ErrorDocument 404 /404.php
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# --- 1. Retired / merged URLs (301) ---
+RewriteRule ^drug-addiction-treatment(\.php)?/?$ https://navdurgacarefoundation.com/drug-addiction [R=301,L,NE]
+RewriteRule ^brown-sugar-addiction-treatment(\.php)?/?$ https://navdurgacarefoundation.com/brown-sugar-treatment [R=301,L,NE]
+RewriteRule ^whitener-de-addiction-treatment(\.php)?/?$ https://navdurgacarefoundation.com/whitener-addiction-treatment [R=301,L,NE]
+RewriteRule ^nasha-mukti-kendra-punjab-9996553638(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-punjab [R=301,L,NE]
+RewriteRule ^nasha-mukti-kendra-in-punjab-9996553638(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-punjab [R=301,L,NE]
+RewriteRule ^nasha-mukti-kendra-jammu-and-kashmir-ladakh(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-jammu-kashmir [R=301,L,NE]
+RewriteRule ^nasha-mukti-kendra-machhiwara-sahib(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-machhiwara [R=301,L,NE]
+RewriteRule ^nasha-mukti-kendra-yamunanagar(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-yamuna-nagar [R=301,L,NE]
+RewriteRule ^100-recovery-nasha-mukti-kendra-in-punjab(\.php)?/?$ https://navdurgacarefoundation.com/blog-nasha-mukti-kendra-in-punjab [R=301,L,NE]
+RewriteRule ^top-nasha-mukti-kendra-in-punjab-for-alcohol-drug-rehabilitation(\.php)?/?$ https://navdurgacarefoundation.com/blog-nasha-mukti-kendra-in-punjab [R=301,L,NE]
+RewriteRule ^trusted-nasha-mukti-kendra-in-jammu-kashmir-for-addiction-recovery(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-jammu-kashmir [R=301,L,NE]
+RewriteRule ^best-nasha-mukti-kendra-in-haryana-for-drug-alcohol-addiction-recovery(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-haryana [R=301,L,NE]
+RewriteRule ^top-10-rehabilitation-centre-in-india-for-nasha-mukti-kendra(\.php)?/?$ https://navdurgacarefoundation.com/best-nasha-mukti-kendra-in-india [R=301,L,NE]
+
+# --- 2. Template fragments and demo files must not be public ---
+RewriteRule ^(header|footer|product-list)(\.php)?/?$ - [G,L]
+RewriteRule ^demo(/|$) - [G,L]
+RewriteRule ^(inc|data|build-tools|reports)(/|$) - [F,L]
+RewriteRule (^|/)\.(?!well-known) - [F,L]
+
+# --- 3. Old pattern: /nasha-mukti-kendra-in-<name> -> /nasha-mukti-kendra-<name> ---
+RewriteRule ^nasha-mukti-kendra-in-(.+?)(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-$1 [R=301,L,NE]
+
+# --- 4. Clean URLs: /page.php -> /page, /index -> / (skip the form endpoint) ---
+RewriteCond %{THE_REQUEST} \s/+index(\.php|\.html?)?(\?\S*)?\s [NC]
+RewriteRule ^index(\.php|\.html?)?$ https://navdurgacarefoundation.com/ [R=301,L,NE]
+RewriteCond %{REQUEST_URI} !^/form/
+RewriteCond %{THE_REQUEST} \s/+([^?\s]+?)\.php[\s?]
+RewriteRule ^ https://navdurgacarefoundation.com/%1 [R=301,L,NE]
+
+# --- 5. Remove a trailing slash on non-directory URLs ---
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)/$ https://navdurgacarefoundation.com/$1 [R=301,L,NE]
+
+# --- 6. Force https and the non-www host (one hop) ---
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://navdurgacarefoundation.com%{REQUEST_URI} [R=301,L,NE]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://navdurgacarefoundation.com%{REQUEST_URI} [R=301,L,NE]
+
+# Old spam/probe pattern kept from the previous configuration.
+RewriteCond %{QUERY_STRING} (^|&)amp($|&)
+RewriteRule ^ - [F,L]
+
+# --- 7. Serve /page from /page.php ---
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.+)$ $1.php [L]
+</IfModule>
+
+# --- Compression and caching ---
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml text/xml application/xml
+</IfModule>
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/webp "access plus 1 year"
+ExpiresByType image/jpeg "access plus 1 year"
+ExpiresByType image/png "access plus 1 year"
+ExpiresByType image/x-icon "access plus 1 year"
+ExpiresByType text/css "access plus 1 year"
+ExpiresByType application/javascript "access plus 1 year"
+</IfModule>
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+# Block list carried over from the previous configuration (requires mod_authz_core, Apache 2.4+).
+<IfModule mod_authz_core.c>
+<RequireAll>
+Require all granted
+Require not ip 69.49.228.191
+</RequireAll>
+</IfModule>
+
+<Files 403.shtml>
+Require all granted
+</Files>
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# This domain inherits the "PHP" package.
+# php -- END cPanel-generated handler, do not edit
