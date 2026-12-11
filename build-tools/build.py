@@ -41,10 +41,15 @@ REDIRECTS = [
  ('/nasha-mukti-kendra-jammu-and-kashmir-ladakh', '/nasha-mukti-kendra-jammu-kashmir', 'Near-duplicate of the J&K page; Ladakh has its own page'),
  ('/nasha-mukti-kendra-machhiwara-sahib', '/nasha-mukti-kendra-machhiwara', 'Old internal links pointed to a URL that never existed'),
  ('/nasha-mukti-kendra-yamunanagar', '/nasha-mukti-kendra-yamuna-nagar', 'Old internal links pointed to a URL that never existed'),
- ('/100-recovery-nasha-mukti-kendra-in-punjab', '/blog-nasha-mukti-kendra-in-punjab', 'URL/title promised "100% recovery"; merged into the Punjab guide'),
- ('/top-nasha-mukti-kendra-in-punjab-for-alcohol-drug-rehabilitation', '/blog-nasha-mukti-kendra-in-punjab', 'Near-duplicate Punjab article merged into one guide'),
+ ('/100-recovery-nasha-mukti-kendra-in-punjab', '/nasha-mukti-kendra-punjab', 'URL/title promised "100% recovery"; merged into the Punjab page'),
+ ('/top-nasha-mukti-kendra-in-punjab-for-alcohol-drug-rehabilitation', '/nasha-mukti-kendra-punjab', 'Near-duplicate Punjab article merged into the Punjab page'),
  ('/trusted-nasha-mukti-kendra-in-jammu-kashmir-for-addiction-recovery', '/nasha-mukti-kendra-jammu-kashmir', 'Copy of the Punjab article with wrong H1; merged into the J&K page'),
  ('/best-nasha-mukti-kendra-in-haryana-for-drug-alcohol-addiction-recovery', '/nasha-mukti-kendra-haryana', 'Overlapping article merged into the Haryana page'),
+ ('/blog-nasha-mukti-kendra-in-punjab', '/nasha-mukti-kendra-punjab', 'Guide competed with the Punjab page for the same query; its content now sits on the Punjab page'),
+ ('/nasha-mukti-kendra-leh-ladakh', '/nasha-mukti-kendra-leh', 'Duplicate of the Leh page (Ladakh has its own hub)'),
+ ('/nasha-mukti-kendra-in-leh-ladakh', '/nasha-mukti-kendra-leh', 'Legacy /in- URL of a merged duplicate'),
+ ('/nasha-mukti-kendra-kullu-manali', '/nasha-mukti-kendra-kullu', 'Duplicate of the Kullu page (Manali has its own page)'),
+ ('/nasha-mukti-kendra-in-kullu-manali', '/nasha-mukti-kendra-kullu', 'Legacy /in- URL of a merged duplicate'),
  ('/top-10-rehabilitation-centre-in-india-for-nasha-mukti-kendra', '/best-nasha-mukti-kendra-in-india', 'Unverifiable "Top 10" ranking removed; replaced by a criteria guide'),
 ]
 with open(os.path.join(ROOT, '..', 'reports', 'redirect-map.csv'), 'w', newline='') as f:

@@ -149,6 +149,7 @@ page_hero(h($h1), $lede, $eyebrow);
     <?php endforeach; else: $items = reset($groups) ?: []; asort($items); ?>
       <ul class="chips"><?php foreach ($items as $s => $n): ?><li><a href="<?= h(loc_path($s)) ?>">Nasha Mukti Kendra in <?= h($n) ?></a></li><?php endforeach; ?></ul>
     <?php endif; ?>
+    <?php if ($slug === 'punjab') readfile(__DIR__ . '/punjab-guide.html'); ?>
     <p>Do not see your town? <a href="/contact-us">Contact us</a>. We guide families from other areas too.</p>
   <?php else:
     $va = crc32($slug . 'a'); $vb = crc32($slug . 'b'); $vc = crc32($slug . 'c'); $vd = crc32($slug . 'd');

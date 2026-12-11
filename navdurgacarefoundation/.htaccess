@@ -17,10 +17,15 @@ RewriteRule ^nasha-mukti-kendra-in-punjab-9996553638(\.php)?/?$ https://navdurga
 RewriteRule ^nasha-mukti-kendra-jammu-and-kashmir-ladakh(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-jammu-kashmir [R=301,L,NE]
 RewriteRule ^nasha-mukti-kendra-machhiwara-sahib(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-machhiwara [R=301,L,NE]
 RewriteRule ^nasha-mukti-kendra-yamunanagar(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-yamuna-nagar [R=301,L,NE]
-RewriteRule ^100-recovery-nasha-mukti-kendra-in-punjab(\.php)?/?$ https://navdurgacarefoundation.com/blog-nasha-mukti-kendra-in-punjab [R=301,L,NE]
-RewriteRule ^top-nasha-mukti-kendra-in-punjab-for-alcohol-drug-rehabilitation(\.php)?/?$ https://navdurgacarefoundation.com/blog-nasha-mukti-kendra-in-punjab [R=301,L,NE]
+RewriteRule ^100-recovery-nasha-mukti-kendra-in-punjab(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-punjab [R=301,L,NE]
+RewriteRule ^top-nasha-mukti-kendra-in-punjab-for-alcohol-drug-rehabilitation(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-punjab [R=301,L,NE]
 RewriteRule ^trusted-nasha-mukti-kendra-in-jammu-kashmir-for-addiction-recovery(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-jammu-kashmir [R=301,L,NE]
 RewriteRule ^best-nasha-mukti-kendra-in-haryana-for-drug-alcohol-addiction-recovery(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-haryana [R=301,L,NE]
+RewriteRule ^blog-nasha-mukti-kendra-in-punjab(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-punjab [R=301,L,NE]
+RewriteRule ^nasha-mukti-kendra-leh-ladakh(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-leh [R=301,L,NE]
+RewriteRule ^nasha-mukti-kendra-in-leh-ladakh(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-leh [R=301,L,NE]
+RewriteRule ^nasha-mukti-kendra-kullu-manali(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-kullu [R=301,L,NE]
+RewriteRule ^nasha-mukti-kendra-in-kullu-manali(\.php)?/?$ https://navdurgacarefoundation.com/nasha-mukti-kendra-kullu [R=301,L,NE]
 RewriteRule ^top-10-rehabilitation-centre-in-india-for-nasha-mukti-kendra(\.php)?/?$ https://navdurgacarefoundation.com/best-nasha-mukti-kendra-in-india [R=301,L,NE]
 
 # --- 2. Template fragments and demo files must not be public ---

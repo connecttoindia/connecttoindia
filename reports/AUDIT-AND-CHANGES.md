@@ -5,7 +5,7 @@ Target domain: https://navdurgacarefoundation.com/  ·  Prepared by Connect To I
 | File | Purpose |
 |---|---|
 | `navdurgacarefoundation-site.zip` | Upload-ready site (PHP/Apache, cPanel-compatible) |
-| `reports/seo-sheet.csv` / `.json` | Page-by-page sheet: URL, title, description, H1, canonical, robots, indexability, word count (226 URLs) |
+| `reports/seo-sheet.csv` / `.json` | Page-by-page sheet: URL, title, description, H1, canonical, robots, indexability, word count (223 URLs) |
 | `reports/redirect-map.csv` | 301 map (also encoded in `.htaccess`) |
 | `reports/CLAIMS-REGISTER.md` | Claims removed or softened, and items needing your confirmation |
 | `build-tools/` | Generators and QA crawler (not part of the upload ZIP) |
@@ -26,9 +26,9 @@ Target domain: https://navdurgacarefoundation.com/  ·  Prepared by Connect To I
 - **Architecture:** shared includes (`inc/`), data-driven pages (`data/`), tiny page stubs; self-hosted CSS and vanilla JS (no jQuery, no external theme host).
 - **Design:** responsive mobile/tablet/desktop layout, mobile bottom call/WhatsApp/enquire bar, accessible nav (keyboard, focus-visible, AA-checked colours), labelled form fields, alt text.
 - **Performance:** images 15 MB → 5.8 MB with WebP siblings, width/height set, lazy loading, analytics deferred to window load, gzip and cache headers.
-- **SEO:** unique title/description/H1 on every page (0 duplicates), one H1, canonical on every page, Open Graph/Twitter, breadcrumbs + BreadcrumbList, Organization/MedicalBusiness, WebSite, ContactPage, MedicalWebPage, Article JSON-LD built only from visible, verified info; sitemap lists only the 226 canonical 200 URLs; robots.txt reviewed (`/form/` disallowed).
-- **Locations:** 202 location URLs preserved or consolidated; 9 state hubs link to every city; each city page has its own state/district context, distance and direction to the Parwanoo centre, nearby places, rotating treatment links and FAQs. Only Parwanoo is presented as a physical centre; all other pages state clearly that treatment is at Parwanoo and support elsewhere is by phone/WhatsApp.
-- **Treatments / guides:** 10 treatment pages and 6 guides rewritten in medically general language (no outcome promises; emergency 112 and Tele-MANAS 14416 pointers).
+- **SEO:** unique title/description/H1 on every page (0 duplicates), one H1, canonical on every page, Open Graph/Twitter, breadcrumbs + BreadcrumbList, Organization/MedicalBusiness, WebSite, ContactPage, MedicalWebPage, Article JSON-LD built only from visible, verified info; sitemap lists only the 223 canonical 200 URLs; robots.txt reviewed (`/form/` disallowed).
+- **Locations:** 200 unique location URLs (duplicates merged by 301); 9 state hubs link to every city; each city page has its own state/district context, distance and direction to the Parwanoo centre, nearby places, rotating treatment links and FAQs. Only Parwanoo is presented as a physical centre; all other pages state clearly that treatment is at Parwanoo and support elsewhere is by phone/WhatsApp.
+- **Treatments / guides:** 10 treatment pages and 5 guides rewritten in medically general language (no outcome promises; emergency 112 and Tele-MANAS 14416 pointers).
 - **Forms:** new `form/enquiry.php` (validation, honeypot, minimum fill time, per-IP rate limit, same-origin check, mail()).
 - **Legal pages:** privacy and terms rewritten as drafts, marked for legal review.
 - **.htaccess:** single-hop 301s with absolute targets (http→https, www→non-www, `.php`, `/index`, trailing slash, `-in-` URLs, merged duplicates); real 404/410/403; sensitive folders blocked; `.well-known` preserved.
@@ -36,12 +36,12 @@ Target domain: https://navdurgacarefoundation.com/  ·  Prepared by Connect To I
 
 ## 4. Verification performed (local)
 - `php -l` on all PHP files: clean.
-- Crawl of all 226 sitemap URLs: HTTP 200, canonical = URL, exactly one H1, no duplicate titles/descriptions/H1s, 0 broken internal links; descriptions 70–160 chars.
+- Crawl of all 223 sitemap URLs: HTTP 200, canonical = URL, exactly one H1, no duplicate titles/descriptions/H1s, 0 broken internal links; descriptions 70–160 chars.
 - Real Apache 2.4 run: every redirect rule tested as a single hop; 404 / 410 / 403 / 200 results as intended; query strings preserved.
 - Playwright at 375 / 768 / 1280 px: no horizontal overflow (one 768 px overflow on the Parwanoo page was fixed); console errors limited to external hosts blocked in the sandbox.
 
 ## 5. Indexability vs confirmed indexing
-- **Technical indexability (verified locally):** all 226 URLs are crawlable, linked from hubs/all-city, in the sitemap, self-canonical, with no noindex.
+- **Technical indexability (verified locally):** all 223 URLs are crawlable, linked from hubs/all-city, in the sitemap, self-canonical, with no noindex.
 - **Confirmed indexing: NOT verifiable here.** Needs Google Search Console after deployment (submit sitemap, URL Inspection on key pages). Google may choose not to index near-duplicate location pages.
 
 ## 6. Flags – please confirm / needs live server or Search Console
@@ -50,7 +50,7 @@ Target domain: https://navdurgacarefoundation.com/  ·  Prepared by Connect To I
 3. **Address / locality:** confirm "Parwanoo" vs "Solan" wording and the correct map pin (schema coordinates were omitted because they conflicted with the map embed).
 4. **Other centres:** confirm that Parwanoo is the only physical centre and whether pickup/transport is offered (not claimed).
 5. **Location data:** districts, nearby places, coordinates and distances are AI-drafted approximations. `kurali` and `banur` have no district. Please review.
-6. **Doorway-page risk:** ~190 near-template city pages (median 6-word similarity 0.39, max about 0.69) can be treated as doorway/thin content. Recommend consolidating overlapping slugs (leh / leh-ladakh / ladakh, kullu / kullu-manali / manali, jammu / jammu-kashmir, cheeka / cheema) and adding real local detail (verified helpline, families' FAQs) over time.
+6. **Doorway-page risk:** ~190 near-template city pages (median 6-word similarity 0.39, max about 0.62) can be treated as doorway/thin content. Recommend consolidating further overlapping pages. Already merged by 301: leh-ladakh→leh, kullu-manali→kullu, and the Punjab guide into the Punjab page (its content now sits there). Still separate but closely related: ambala / ambala-cantt, jammu / jammu-kashmir hub, cheeka (Haryana) / cheema (Punjab) — these are different places, kept and adding real local detail (verified helpline, families' FAQs) over time.
 7. **Photos:** confirm gallery images are the real centre and that any visible residents consented.
 8. **Medical review:** treatment, withdrawal and helpline content needs clinician sign-off.
 9. **Legal review:** privacy policy and terms are drafts.

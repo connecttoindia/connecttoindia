@@ -76,32 +76,6 @@ HTML,
 HTML,
 ],
 
-'blog-nasha-mukti-kendra-in-punjab' => [
-  'title' => 'How to Choose a Nasha Mukti Kendra in Punjab | NDCF Guide',
-  'desc' => 'A guide for families in Punjab choosing a Nasha Mukti Kendra: what to look for, questions to ask, and how Nav Durga Care Foundation supports Punjab families.',
-  'h1' => 'How to Choose a Nasha Mukti Kendra in Punjab',
-  'lede' => 'Families across Punjab are looking for dependable de-addiction support. This guide explains what to look for and how to decide.',
-  'img' => '/img/Nasha-Mukti-Kendra-in-Punjab.jpg', 'alt' => 'Family seeking addiction treatment support in Punjab',
-  'card' => 'What families in Punjab should look for and ask when choosing a centre.',
-  'body' => <<<'HTML'
-<p>Substance use affects families in every district of Punjab, from cities such as Ludhiana, Amritsar and Jalandhar to smaller towns. Choosing support can feel overwhelming. These pointers can help.</p>
-<h2>Start with the person&rsquo;s needs</h2>
-<p>Different substances need different approaches. Alcohol and opioid withdrawal may need medical supervision, while stimulant or cannabis dependence relies more on counselling. If there are mental health symptoms as well, ask about <a href="/dual-diagnosis-treatment">dual diagnosis</a> care.</p>
-<h2>Compare options on practical points</h2>
-<ul>
-<li><strong>Assessment and supervision:</strong> who assesses the patient and who supervises withdrawal.</li>
-<li><strong>Programme:</strong> counselling, family sessions, routine and aftercare.</li>
-<li><strong>Costs and rules:</strong> total fees, inclusions, visiting and communication rules, in writing.</li>
-<li><strong>Distance and visits:</strong> consider how often family can visit or take part in sessions.</li>
-</ul>
-<h2>Government and community support</h2>
-<p>Punjab has government de-addiction services, and the Tele-MANAS helpline (14416) offers mental health support. Ask a doctor which option suits your situation.</p>
-<h2>Support from Nav Durga Care Foundation</h2>
-<p>We support families from across Punjab by phone and WhatsApp, and arrange admission to our residential centre at Parwanoo, Himachal Pradesh. Browse the <a href="/nasha-mukti-kendra-punjab">Punjab locations we support</a> or contact us for a confidential conversation.</p>
-<p>We do not promise outcomes. We can explain what our programme involves, what we expect from families, and the realistic path to recovery.</p>
-HTML,
-],
-
 'strategies-that-work-best-to-overcome-alcoholism' => [
   'title' => 'Strategies to Overcome Alcoholism: Practical Steps That Help',
   'desc' => 'Practical strategies for overcoming alcohol dependence: medical advice, counselling, support groups, routines, handling triggers and family support.',

@@ -10,10 +10,9 @@ import json, sys, os
 src = sys.argv[1]   # allcity_state.json
 out = sys.argv[2]   # data/locations.php
 state_of = json.load(open(src))
-state_of.pop('machhiwara-sahib', None); state_of.pop('yamunanagar', None); state_of['machhiwara'] = 'Punjab'; state_of['parwanoo'] = 'Himachal Pradesh'
+state_of.pop('leh-ladakh', None); state_of.pop('kullu-manali', None); state_of.pop('machhiwara-sahib', None); state_of.pop('yamunanagar', None); state_of['machhiwara'] = 'Punjab'; state_of['parwanoo'] = 'Himachal Pradesh'
 state_of['yamuna-nagar'] = 'Haryana'
 for k in ('budgam', 'bandipur', 'shopian'): state_of[k] = 'Jammu & Kashmir'
-state_of['leh-ladakh'] = 'Ladakh'
 for k in ('leh', 'kargil', 'ladakh'): state_of[k] = 'Ladakh'
 state_of['jammu'] = 'Jammu & Kashmir'; state_of['firozpur'] = 'Punjab'; state_of['moga'] = 'Punjab'
 state_of['chandigarh'] = 'Chandigarh'
